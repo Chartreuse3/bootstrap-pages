@@ -21,7 +21,6 @@
   <script src="discount.js"></script>
   <!-- client css -->
   <link rel="stylesheet" href="bootstrap.min.css">
-  
 </head>
 <body>
   <nav class="navbar navbar-expand-md bg-primary-subtle">
@@ -73,41 +72,44 @@
         <p class="lead">Search and find our products here.</p>
         <a href="#" class="btn btn-primary btn-lg me-2"><i class="bi bi-bag"></i> Buy Now</a>
       </div>
-          <div class="row p-2 m-2" id="discount-row">
-      <div class="col px-2 py-4">
-        <h3>Tis the seasoning</h3>
-        <div class="mb-4">
-          Order today! Save 12.5% on Chef Anton's Italian Seasoning.
-          You don't want to make Chef Anton mad, do you?
+      <div class="row p-2 m-2" id="discount-row">
+        <div class="col px-2 py-4">
+          <h3>Tis the seasoning</h3>
+          <div class="mb-4">
+            Order today! Save 12.5% on Chef Anton's Italian Seasoning.
+            You don't want to make Chef Anton mad, do you?
+          </div>
+          <i>Discount expires: 2/25/2025</i><br />
+          <i class="bi bi-receipt"></i> <a href="#" class="discount" data-product="Chef Anton's Italian Seasoning" data-title="Tis the seasoning" data-code="SAVE12">Discount Code</a>
         </div>
-        <i>Discount expires: 2/25/2025</i><br />
-        <i class="bi bi-receipt"></i> <a href="#" class="discount" data-product="Chef Anton's Italian Seasoning">Discount Code</a>
-      </div>
-      <div class="col">
-        Col 2
-      </div>
-      <div class="col">
-        Col 3
-      </div>
-    </div>
-      <div class="col-md-6 text-center">
-        <i class="bi bi-basket" style="font-size: 8rem;"></i>
-      </div>
-    </div>
-  </div>
-    <!-- toast -->
-  <div class="toast-container position-fixed bottom-0 end-0 p-3">
-    <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
-      <div class="toast-header">
-        <strong class="me-auto" id="product">Product</strong>
-        <small class="text-body-secondary">discount title</small>
-        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
-      </div>
-      <div class="toast-body">
-        Discount Code: 1234
+        <div class="col px-2 py-4">
+          <h3>Fresh Produce</h3>
+          <div class="mb-4">
+            Enjoy seasonal produce delivered straight to your front door. Sign up asap for 50% off your first delivery.
+          </div>
+        </div>
+        <div class="col px-2 py-4">
+          <h3>Treats and sweets</h3>
+          <div class="mb-4">
+            Indulge in some of our great desserts.
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-</body>
+  <!-- toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true" data-bs-autohide="false">
+      <div class="toast-header">
+        <strong class="me-auto" data-field="product">Product</strong>
+        <small class="text-body-secondary" data-field="title">discount title</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body">
+        Discount Code: <span data-field="code">1234</span>
+      </div>
+    </div>
+  </div>
+  </body>
 </html>
